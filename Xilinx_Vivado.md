@@ -38,3 +38,7 @@ foreach i [list_property [get_bd_cells axi_vdma_0]] { puts "$i"}
 
 ## что такое slack
 https://www.xilinx.com/itp/xilinx10/isehelp/pta_p_period_path.htm
+
+## Block Desing
+* Модуль Utility Vector Logic: различные логические операции.
+* Модуль ConCat:  склеивание шин данных
