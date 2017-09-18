@@ -57,3 +57,8 @@ df -h
 
 ### Ubuntu: добавление нового жесткого диска и перенос /home ###
 https://rtfm.co.ua/ubuntu-dobavlenie-novogo-zhestkogo-diska-i-perenos-home/
+
+### Информация о дисках, разделах и т.д. ###
+https://linux-notes.org/kak-uznat-informatsiyu-o-zhestkih-diskah-serijny-j-nomer-model-interfejs/
+lsblk -o NAME,FSTYPE,SIZE,MOUNTPOINT,LABEL
+hdparm -i /dev/sdf
