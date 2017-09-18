@@ -15,3 +15,23 @@ list_property [get_bd_cells axi_vdma_0]
 ```
 foreach i [list_property [get_bd_cells axi_vdma_0]] { puts "$i"}
 ```
+
+## Source Synchronus
+```
+----------                     ---------
+|         | ------> CLK-----> |         |
+|   SRC   |                   |  DST    |
+|   DEV   |-------> DATA----> |  DEV    |
+ ----------                    ---------
+```
+Это когда источник генерит и данные и clk для этих данных.
+
+А если так
+```
+----------                     ---------
+|         | <----- CLK <----- |         |
+|   SRC   |                   |   DST   |
+|   DEV   |-------> DATA----> |  DEV    |
+ ----------                    ---------
+```
+то это похоже System Synchronus
