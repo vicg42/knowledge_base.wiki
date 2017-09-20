@@ -5,4 +5,5 @@
 * [Text Editors](https://github.com/vicg42/knowledge_base/wiki/Linux_text_editor)
 * [Команды](https://github.com/vicg42/knowledge_base/wiki/Linux_command)
 # Altera
+* [Разное](https://github.com/vicg42/knowledge_base/wiki/Altera)
 * [NIOS](https://github.com/vicg42/knowledge_base/wiki/Altera_NIOS)
