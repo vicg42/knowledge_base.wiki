@@ -1,1 +1,1 @@
-info
+## [Generation of .pof file from .sof file for Altera FPGA](http://www.chroniclesofatechnophile.com/2013/06/generation-of-pof-file-from-sof-file.html)
