@@ -7,3 +7,4 @@
 # Altera
 * [Разное](https://github.com/vicg42/knowledge_base/wiki/Altera)
 * [NIOS](https://github.com/vicg42/knowledge_base/wiki/Altera_NIOS)
+# [Ethernet](https://github.com/vicg42/knowledge_base/wiki/Ethernet)
