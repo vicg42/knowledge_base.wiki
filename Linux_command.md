@@ -62,3 +62,6 @@ https://rtfm.co.ua/ubuntu-dobavlenie-novogo-zhestkogo-diska-i-perenos-home/
 https://linux-notes.org/kak-uznat-informatsiyu-o-zhestkih-diskah-serijny-j-nomer-model-interfejs/
 lsblk -o NAME,FSTYPE,SIZE,MOUNTPOINT,LABEL
 hdparm -i /dev/sdf
+
+### passwd ###
+* passwd не ругается на сложность пароля, если его запустить от рута: sudo passwd username
