@@ -12,3 +12,26 @@
 ```
 vsim -modelsimini d:/Work/lib/LIB_Xilinx/Vidado/QuestaSim/modelsim.ini -t 1ps -novopt -L unisim -lib work mac_rgmii_tb
 ```
+
+## Использование glbl.v (Xilinx) ##
+```
+file delete -force -- work
+
+vlib work
+
+vlog $env(XILINX)/verilog/src/glbl.v
+
+vlog ./rgmii/mac_rgmii.v
+vlog ./rgmii/crc.v
+vlog ./rgmii/send_ethframe.v
+
+vlog  ./mac_rgmii_tb.sv -sv
+
+vsim -modelsimini d:/Work/lib/LIB_Xilinx/Vidado/QuestaSim/modelsim.ini -t 1ps -novopt -L unisims_ver -lib work mac_rgmii_tb work.glbl
+
+do mac_rgmii_tb_wave.do
+view wave
+view structure
+view signals
+run 1000ns
+```
