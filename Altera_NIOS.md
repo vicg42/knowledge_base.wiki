@@ -6,3 +6,5 @@
 ```
 nios2-download -g d:/Work/Axonim/prj/MedelCom/fpga/KitCycloneIV/software/test0_hello/hello_world.elf
 ```
+### the memory initialization
+https://www.altera.com/support/support-resources/knowledge-base/solutions/rd12062004_8707.html
