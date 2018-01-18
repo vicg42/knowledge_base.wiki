@@ -68,4 +68,4 @@ hdparm -i /dev/sdf
 
 ### date ###
 * convert date to linux timestamp: date +%s
-* convert linux timestamp to date: date -d @1267619929
+* convert linux timestamp to date: date -d @1332468005 '+%Y-%m-%d %H:%M:%S'
