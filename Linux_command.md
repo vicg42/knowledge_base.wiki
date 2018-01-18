@@ -65,3 +65,7 @@ hdparm -i /dev/sdf
 
 ### passwd ###
 * passwd не ругается на сложность пароля, если его запустить от рута: sudo passwd username
+
+### date ###
+* convert date to linux timestamp: date +%s
+* convert linux timestamp to date: date -d @1267619929
