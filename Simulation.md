@@ -13,6 +13,12 @@
 vsim -modelsimini d:/Work/lib/LIB_Xilinx/Vidado/QuestaSim/modelsim.ini -t 1ps -novopt -L unisim -lib work mac_rgmii_tb
 ```
 
+* Изминение единиц времени в окне wave
+```
+view wave
+config wave -timelineunits us
+```
+
 ## Использование glbl.v (Xilinx) ##
 ```
 file delete -force -- work
