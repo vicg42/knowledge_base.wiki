@@ -7,3 +7,6 @@ quartus_asm <project name>
 ```
 
 ## [How can I simulate pull-up and pull-down resistors in the ModelSim software?](https://www.altera.com/support/support-resources/knowledge-base/solutions/rd05202002_6241.html)
+
+## Помощь по управлению проектом Quartus из консоли
+quartus_sh --qhelp
