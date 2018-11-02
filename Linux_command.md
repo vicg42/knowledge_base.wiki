@@ -1,3 +1,11 @@
+#### Для установки часового пояса необходимо выполнить в консоли команды: ####
+```
+    mv /etc/localtime /etc/localtime.old 
+    ln -s /usr/share/zoneinfo/Europe/Kiev /etc/localtime 
+    hwclock --systohc --utc
+    ntpdate pool.ntp.org
+    chkconfig --add ntpdate
+```
 #### Как переименовать файл/каталог? ####
 ```
     mv [source] [destination]
