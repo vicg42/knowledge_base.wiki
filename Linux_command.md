@@ -1,3 +1,7 @@
+#### Чтение значений из бинарного файла: ####
+```
+hexdump -v -e '/1 "%02X\n"' /usr/local/bin/fpga_firmware_juno.bit | while read c; do echo $c; sleep 0.25; done
+```
 #### Для установки часового пояса необходимо выполнить в консоли команды: ####
 ```
     mv /etc/localtime /etc/localtime.old 
