@@ -1,3 +1,25 @@
+#### Автомантирование чарез fstab ####
+* sudo blkid
+```
+(пример вывода)
+/dev/sda1: UUID="00a4ad8e-dbcc-4c32-a0b4-074b5ee2bfb4" TYPE="ext4"  
+/dev/sda2: LABEL="Win7" UUID="0E42D6D242D6BE21" TYPE="ntfs"  
+/dev/sda3: LABEL="Shared" UUID="7ECCC7F5CCC7A62D" TYPE="ntfs"  
+/dev/sda4: UUID="1050e484-896f-42a9-bdb3-49eb1255cc77" TYPE="swap"  
+/dev/sr0: LABEL="DrWebLiveCD" TYPE="iso9660"  
+/dev/sdb1: LABEL="TRENDNET8GB" UUID="355B-FE37" TYPE="ext4" 
+```
+* sudo /etc/fstab
+* добавляем в конец файла:
+```
+#мантирую раздел /dev/sdb1 в /mnt/hdd2
+UUID="355B-FE37" /mnt/hdd2 ext4 default 0 0 
+```
+* сохраняем
+* sudo mount -a 
+
+
+
 #### Чтение значений из бинарного файла: ####
 ```
 hexdump -v -e '/1 "%02X\n"' /usr/local/bin/fpga_firmware_juno.bit | while read c; do echo $c; sleep 0.25; done
