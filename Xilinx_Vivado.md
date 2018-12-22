@@ -1,3 +1,8 @@
+## Vivado mode
+* gui
+* tcl
+* batch
+
 ## Как просмотреть все свойства BITSTREAM.CONFIG
 1. Компилирум проект
 2. открыть (слева) Implementation/Open implemented desing и в закладке TCL Console ввести скроку:
