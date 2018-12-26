@@ -1,7 +1,9 @@
 ## Vivado mode
 * gui
 * tcl
+  * %XILINX_VV%bin\vivado.bat -mode tcl -source run.tcl
 * batch
+
 
 ## Как просмотреть все свойства BITSTREAM.CONFIG
 1. Компилирум проект
