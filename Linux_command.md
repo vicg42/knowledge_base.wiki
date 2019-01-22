@@ -9,7 +9,7 @@
 /dev/sr0: LABEL="DrWebLiveCD" TYPE="iso9660"  
 /dev/sdb1: LABEL="TRENDNET8GB" UUID="355B-FE37" TYPE="ext4" 
 ```
-* sudo /etc/fstab
+* sudo mc -e /etc/fstab
 * добавляем в конец файла:
 ```
 #мантирую раздел /dev/sdb1 в /mnt/hdd2
