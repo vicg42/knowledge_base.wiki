@@ -1,9 +1,6 @@
 Coef. 3.10 encoding.<br>
 * 3 - кол-во бит в целой части + знак
 * 10 - кол-во бит дробной части
-# Gitlab
-* [Gitlab](https://github.com/vicg42/knowledge_base/wiki/Gitlab)
-
 #  Xilinx
 * [Vivado](https://github.com/vicg42/knowledge_base/wiki/Xilinx_Vivado)
 * [SDK](https://github.com/vicg42/knowledge_base/wiki/Xilinx_SDK)
@@ -20,3 +17,4 @@ Coef. 3.10 encoding.<br>
 * [NIOS](https://github.com/vicg42/knowledge_base/wiki/Altera_NIOS)
 # [Ethernet](https://github.com/vicg42/knowledge_base/wiki/Ethernet)
 # [Simulation](https://github.com/vicg42/knowledge_base/wiki/Simulation)
+# [Gitlab](https://github.com/vicg42/knowledge_base/wiki/Gitlab)
