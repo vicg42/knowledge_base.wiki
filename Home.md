@@ -1,7 +1,7 @@
 Coef. 3.10 encoding.<br>
 * 3 - кол-во бит в целой части + знак
 * 10 - кол-во бит дробной части
-#Gitlab
+# Gitlab
 * [Gitlab](https://github.com/vicg42/knowledge_base/wiki/Gitlab)
 
 #  Xilinx
