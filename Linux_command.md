@@ -1,3 +1,19 @@
+#### Bash
+1. ! EXPRESSION	The EXPRESSION is false.
+1. -n STRING	The length of STRING is greater than zero.
+1. -z STRING	The lengh of STRING is zero (ie it is empty).
+1. STRING1 = STRING2	STRING1 is equal to STRING2
+1. STRING1 != STRING2	STRING1 is not equal to STRING2
+1. INTEGER1 -eq INTEGER2	INTEGER1 is numerically equal to INTEGER2
+1. INTEGER1 -gt INTEGER2	INTEGER1 is numerically greater than INTEGER2
+1. INTEGER1 -lt INTEGER2	INTEGER1 is numerically less than INTEGER2
+1. -d FILE	FILE exists and is a directory.
+1. -e FILE	FILE exists.
+1. -r FILE	FILE exists and the read permission is granted.
+1. -s FILE	FILE exists and it's size is greater than zero (ie. it is not empty).
+1. -w FILE	FILE exists and the write permission is granted.
+1. -x FILE	FILE exists and the execute permission is granted.
+
 ####
 ssh-keygen -f "/home/user/.ssh/known_hosts" -R 10.0.0.1
 
