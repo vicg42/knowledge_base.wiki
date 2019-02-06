@@ -1,4 +1,5 @@
 #Bash parser input arguments
+```
 #---- Parser input arguments: begin
 # A POSIX variable
 OPTIND=1         # Reset in case getopts has been used previously in the shell.
@@ -47,7 +48,7 @@ shift $((OPTIND-1))
 
 [ "${1:-}" = "--" ] && shift
 #----Parser input arguments: end
-
+```
 #### Bash
 1. ! EXPRESSION	The EXPRESSION is false.
 1. -n STRING	The length of STRING is greater than zero.
