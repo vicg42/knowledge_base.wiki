@@ -1,3 +1,53 @@
+#Bash parser input arguments
+#---- Parser input arguments: begin
+# A POSIX variable
+OPTIND=1         # Reset in case getopts has been used previously in the shell.
+
+# Initialize our own variables:
+
+while getopts "hscp:f:d:" opt; do
+    case "$opt" in
+    c)  CLEAR_DEV="on"
+        ;;
+    s)  STRIP_EMMC="on"
+        ;;
+    p)  PASS=$OPTARG
+        ;;
+    f)  EMMC_FILE=$OPTARG
+        if [ `echo "$EMMC_FILE" | grep -Eo '.{5}$'` != ".emmc" ]; then
+            echo "Bad name of file emmc: try -h"
+            exit 0
+        fi
+        ;;
+    d)  DEV=$OPTARG
+        if [ -z `find /dev -type b | grep "$DEV$"` ]; then
+            echo "Bad device name: try -h"
+            exit 0
+        fi
+        ;;
+    *|h)
+        echo "Usage: ./$SCRIPT_NAME [option]";
+        echo "Mandatory option:";
+        echo "    -h              help";
+        echo "    -s              strip emmc file";
+        echo "    -c              clear device(/dev/sd*)";
+        echo "    -p  <string>    password for run under root";
+        echo "    -d  <string>    device(/dev/sd*)";
+        echo "    -f  <string>    path to file *.emmc>";
+        echo ""
+        echo "Example: $SCRIPT_NAME -p user -d /dev/sdb -f ./falcon.emmc";
+        echo "         $SCRIPT_NAME -s -p user -d /dev/sdb -f ./falcon.emmc";
+        echo "         $SCRIPT_NAME -c -p user -d /dev/sdb";
+        exit 0
+        ;;
+    esac
+done
+
+shift $((OPTIND-1))
+
+[ "${1:-}" = "--" ] && shift
+#----Parser input arguments: end
+
 #### Bash
 1. ! EXPRESSION	The EXPRESSION is false.
 1. -n STRING	The length of STRING is greater than zero.
