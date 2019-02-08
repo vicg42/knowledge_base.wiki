@@ -1,3 +1,9 @@
+#Распаковка .ISO с помощью командной строки#
+```
+sudo mkdir /mnt/iso
+sudo mount -o loop /home/tim/Downloads/image1.iso /mnt/iso
+```
+
 #Bash parser input arguments
 ```
 #---- Parser input arguments: begin
