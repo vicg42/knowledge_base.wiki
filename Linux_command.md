@@ -2,6 +2,7 @@
 ```
 sudo mkdir /mnt/iso
 sudo mount -o loop /home/tim/Downloads/image1.iso /mnt/iso
+sudo umount -o /mnt/iso
 ```
 
 #Bash parser input arguments
