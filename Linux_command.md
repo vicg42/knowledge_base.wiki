@@ -94,7 +94,7 @@ echo "превед" | grep -Eo '.{3}$' - оставляет последние 3
 * добавляем в конец файла:
 ```
 #мантирую раздел /dev/sdb1 в /mnt/hdd2
-UUID="355B-FE37" /mnt/hdd2 ext4 default 0 0 
+UUID="355B-FE37" /mnt/hdd2 ext4 defaults 0 0 
 ```
 * сохраняем
 * sudo mount -a 
