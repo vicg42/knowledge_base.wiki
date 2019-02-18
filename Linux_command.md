@@ -1,4 +1,5 @@
 # tar
+* tar -cf community_images.tar.gz  <path to folder>
 * tar -xvzf community_images.tar.gz
    * f: this must be the last flag of the command, and the tar file must be immediately after. It tells tar the name and path of the compressed file.
    * z: tells tar to decompress the archive using gzip
