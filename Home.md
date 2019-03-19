@@ -20,4 +20,4 @@ Coef. 3.10 encoding.<br>
 * [NIOS](https://github.com/vicg42/knowledge_base/wiki/Altera_NIOS)
 # [Ethernet](https://github.com/vicg42/knowledge_base/wiki/Ethernet)
 # [Simulation](https://github.com/vicg42/knowledge_base/wiki/Simulation)
-# [Gitlab](https://github.com/vicg42/knowledge_base/wiki/Gitlab)
+# [Gitlab/Git](https://github.com/vicg42/knowledge_base/wiki/Gitlab)
