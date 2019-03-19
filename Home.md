@@ -1,6 +1,9 @@
 Coef. 3.10 encoding.<br>
 * 3 - кол-во бит в целой части + знак
 * 10 - кол-во бит дробной части
+#  Putty
+* Вставка буфера обмена в консоль (Key: SHIFT + Ins)
+
 #  Xilinx
 * [Vivado](https://github.com/vicg42/knowledge_base/wiki/Xilinx_Vivado)
 * [SDK](https://github.com/vicg42/knowledge_base/wiki/Xilinx_SDK)
