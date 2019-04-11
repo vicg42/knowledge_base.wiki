@@ -14,6 +14,7 @@ Coef. 3.10 encoding.<br>
 * [Команды](https://github.com/vicg42/knowledge_base/wiki/Linux_command)
 * [Debug](https://github.com/vicg42/knowledge_base/wiki/Linux_debug)
 * [Kernel](https://github.com/vicg42/knowledge_base/wiki/Linux_Kernel)
+* [TMUX](https://github.com/vicg42/knowledge_base/wiki/Linux_tmux)
 
 # Altera
 * [Разное](https://github.com/vicg42/knowledge_base/wiki/Altera)
