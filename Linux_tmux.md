@@ -11,3 +11,8 @@
 * **ctrl + b + x** - kill current pane
 
 ## Sessions
+* **ctrl + b + s** - Display an interactive session list
+* **ctrl + b + (** - Switch to the previous session
+* **ctrl + b + )** - Switch to the next session
+* **ctrl + b + $** - rename sessions
+
