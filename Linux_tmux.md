@@ -5,3 +5,5 @@
    * **ctrl + b + w** - list current windows
    * **ctrl + b + p** - select privious window
    * **ctrl + b + n** - select next window
+## Pans
+* **ctrl + b + c** - split current window
