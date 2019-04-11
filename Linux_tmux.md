@@ -6,4 +6,5 @@
    * **ctrl + b + p** - select privious window
    * **ctrl + b + n** - select next window
 ## Pans
-* **ctrl + b + c** - split current window
+* **ctrl + b + %** - split current window virticaly [у меня перенастроено на "|"]
+* **ctrl + b + "** - split current window horzontal [у меня перенастроено на "-"]
