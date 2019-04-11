@@ -5,9 +5,9 @@
    * **ctrl + b + w** - list current windows
    * **ctrl + b + p** - select privious window
    * **ctrl + b + n** - select next window
-## Pans
+## Panes
 * **ctrl + b + %** - split current window verticaly [у меня перенастроено на "|"]
 * **ctrl + b + "** - split current window horzontal [у меня перенастроено на "-"]
-* **ctrl + b + x** - kill current pan
+* **ctrl + b + x** - kill current pane
 
 ## Sessions
