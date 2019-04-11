@@ -8,3 +8,6 @@
 ## Pans
 * **ctrl + b + %** - split current window verticaly [у меня перенастроено на "|"]
 * **ctrl + b + "** - split current window horzontal [у меня перенастроено на "-"]
+* **ctrl + b + x** - kill current pan
+
+## Sessions
