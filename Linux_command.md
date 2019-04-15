@@ -205,3 +205,4 @@ hdparm -i /dev/sdf
 ### date ###
 * convert date to linux timestamp: date +%s
 * convert linux timestamp to date: date -d @1332468005 '+%Y-%m-%d %H:%M:%S'
+* sudo date +%T -s "11:02:00"  -установка времени
