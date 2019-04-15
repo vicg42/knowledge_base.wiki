@@ -134,6 +134,14 @@ hexdump -v -e '/1 "%02X\n"' /usr/local/bin/fpga_firmware_juno.bit | while read c
     ntpdate pool.ntp.org
     chkconfig --add ntpdate
 ```
+#### Отключить/Включить синхронизацию времени через интернет
+```
+   sudo systemctl stop ntp
+```
+```
+   sudo systemctl start ntp
+```
+
 #### Как переименовать файл/каталог? ####
 ```
     mv [source] [destination]
