@@ -153,6 +153,10 @@ hexdump -v -e '/1 "%02X\n"' /usr/local/bin/fpga_firmware_juno.bit | while read c
 ```
     chmod +x hello.sh
 ```
+### Изменить права на файл/каталог ###
+```
+chown [владелец/группа владельца] [имя файла]
+```
 
 #### linux show kernel configuration: ####
 ```
