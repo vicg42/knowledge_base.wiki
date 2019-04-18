@@ -157,6 +157,7 @@ hexdump -v -e '/1 "%02X\n"' /usr/local/bin/fpga_firmware_juno.bit | while read c
 ```
 chown [владелец/группа владельца] [имя файла]
 ```
+* chown jerry:clients demo.txt
 
 #### linux show kernel configuration: ####
 ```
