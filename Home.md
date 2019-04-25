@@ -7,6 +7,7 @@ Coef. 3.10 encoding.<br>
 #  Xilinx
 * [Vivado](https://github.com/vicg42/knowledge_base/wiki/Xilinx_Vivado)
 * [SDK](https://github.com/vicg42/knowledge_base/wiki/Xilinx_SDK)
+* [Petalinux](https://github.com/vicg42/knowledge_base/wiki/Petalinux)
 * ug908.pdf/Appendix C Configuration Memory Support
 
 #  Linux
