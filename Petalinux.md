@@ -12,3 +12,6 @@
 * petalinux-build
 * petalinux-package --boot --fsbl . /images/linux/zynq_fsbl. elf --u-boot --force
 * В результате в каталоге ./images/linux/ сгенеряться все необходимые файлы
+
+# Update hdf
+*petalinux-config --get-hw-description=./images/linux/ -v
