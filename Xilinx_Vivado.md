@@ -1,3 +1,15 @@
+## Сохранение и просмотр времянок Отладчиком Xilinx Vivado(что то в духе ChipScoupe)
+###  Сохранение времянок
+* cd <путь куда будем сохранять>
+* write_hw_ila_data <имя файла>.ila [upload_hw_ila_data hw_ila_1]
+###  Просмотр времянок
+* Запустить Vivado
+* Открыть Hardware Manager
+* В TCL console:
+    * cd <путь куда к файлу *.ila>
+    * display_hw_ila_data  [read_hw_ila_data ./get_data_bd.ila]
+
+
 ## Write debug probes to file .ltx Vivado
 * open synthesized desing or implemmented desing
 * write_debug_probes -force filename.ltx
