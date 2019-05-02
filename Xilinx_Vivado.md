@@ -1,3 +1,7 @@
+## Write debug probes to file .ltx Vivado
+* open synthesized desing or implemmented desing
+* write_debug_probes -force filename.ltx
+
 ## Vivado mode
 * gui
 * tcl
