@@ -71,3 +71,4 @@ dtc -I dts -O dtb -o $PATH_2_DTS/system_update.dtb $PATH_2_DTS/system_update.dts
 
 mkimage -f $PATH_2_DTS/system_update.its $PATH_2_DTS/system_update.img || exit 1 
 ```
+* [Использование пользовательских скриптов для U-BOOT](https://www.denx.de/wiki/view/DULG/UBootCmdGroupExec#Section_5.9.4.1.)
