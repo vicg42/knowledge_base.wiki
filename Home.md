@@ -4,6 +4,7 @@ Coef. 3.10 encoding.<br>
 # Исходники полезных скриптов
 * https://github.com/vicg42/knowledge_base/tree/master/scripts
 
+# [U-BOOT](https://github.com/vicg42/knowledge_base/wiki/U-BOOT)
 
 #  Putty
 * Вставка буфера обмена в консоль (Key: SHIFT + Ins)
