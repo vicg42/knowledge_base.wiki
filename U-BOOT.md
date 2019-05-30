@@ -1,1 +1,1 @@
-# Full help
+# Full help (https://www.denx.de/wiki/view/DULG/UBoot)
