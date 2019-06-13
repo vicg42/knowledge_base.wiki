@@ -1,3 +1,7 @@
+## Tcl
+* [write_project_tcl](https://www.xilinx.com/support/answers/56421.html)
+* write_bd_tcl -force -no_ip_version ./prj_create.tcl
+
 ## Сохранение и просмотр времянок Отладчиком Xilinx Vivado(что то в духе ChipScoupe)
 ###  Сохранение времянок
 * cd <путь куда будем сохранять>
