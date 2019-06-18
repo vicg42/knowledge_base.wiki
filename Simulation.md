@@ -1,3 +1,7 @@
+## Xilinx compxlib ##
+* Помощь по ключам программы compxlib
+   * Например: %XILINX%\bin\nt64\compxlib -help sim
+
 ## ModelSim ShortKey ##
 Чтобы просмотреть комбинации быстрых клавиш нужно активировать одно из оконо (wave,process...) и нажать CTRL+SHIFT+/
 
