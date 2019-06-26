@@ -1,6 +1,9 @@
 Coef. 3.10 encoding.<br>
 * 3 - кол-во бит в целой части + знак
 * 10 - кол-во бит дробной части
+
+# [ZYNQ](https://github.com/vicg42/knowledge_base/wiki/ZYNQ)
+
 # Исходники полезных скриптов
 * https://github.com/vicg42/knowledge_base/tree/master/scripts
 
