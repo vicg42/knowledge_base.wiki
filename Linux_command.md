@@ -1,3 +1,6 @@
+# Инофрмация о разделах диска (partion)
+* sudo lsblk -o name,mountpoint,label,size,uuid
+
 # kill
 * kill -l - выдаёт список возможных сигналов
 # scp
