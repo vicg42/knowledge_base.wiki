@@ -4,6 +4,8 @@ Coef. 3.10 encoding.<br>
 
 # [ZYNQ](https://github.com/vicg42/knowledge_base/wiki/ZYNQ)
 
+# [MatLab](https://github.com/vicg42/knowledge_base/wiki/MatLab)
+
 # Исходники полезных скриптов
 * https://github.com/vicg42/knowledge_base/tree/master/scripts
 
