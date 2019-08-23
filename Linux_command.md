@@ -1,3 +1,6 @@
+#Монтирование удаленных SMB каталогов
+*https://www.oslogic.ru/knowledge/629/montirovanie-rassharennyh-setevyh-papok-v-ubuntu/
+
 # Инофрмация о разделах диска (partion)
 * sudo lsblk -o name,mountpoint,label,size,uuid
 
