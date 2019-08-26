@@ -1,3 +1,9 @@
+# TMUX Auto start
+* mc -e ./profile
+* add to end
+[ -z "$TMUX"  ] && exec tmux
+
+
 ## Windows
 * В строке состояния * отмечено текущее окно
 * **ctrl + b + c** - create new window
