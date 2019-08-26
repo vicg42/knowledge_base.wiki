@@ -1,3 +1,6 @@
+# DM (Display Manager)
+https://askubuntu.com/questions/932103/how-can-i-know-the-display-manager-its-being-used
+
 #Монтирование удаленных SMB каталогов
 *https://www.oslogic.ru/knowledge/629/montirovanie-rassharennyh-setevyh-papok-v-ubuntu/
 
