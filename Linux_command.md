@@ -1,3 +1,6 @@
+# Ubuntu Linux Change Hostname (computer name)
+* https://www.cyberciti.biz/faq/ubuntu-change-hostname-command/
+
 # Light locker (Savescreen + setting)
 * sudo apt-get install light-locker
 * sudo apt-get install light-locker-settings
