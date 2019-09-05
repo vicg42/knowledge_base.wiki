@@ -21,3 +21,6 @@ git rm file.txt
 
 # удалить каталог
 git rm -r tmp_files
+
+# Просмотр адреса к удаленный репозиторию
+git remote -v
