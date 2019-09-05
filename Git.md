@@ -18,3 +18,6 @@ git mv file.txt new_dir/txt
 
 # удалить файл
 git rm file.txt
+
+# удалить каталог
+git rm -r tmp_files
