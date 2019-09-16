@@ -1,3 +1,10 @@
+# MERG
+* git branch 
+  *sdcard
+   master
+* git checkout master 
+* git merge --no-ff sdcard
+
 # Показать всю историю файла (включая историю переименований).
 * git log --follow -p -- <файл>
 
