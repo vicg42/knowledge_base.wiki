@@ -1,7 +1,7 @@
 # MERG
 * git branch 
-  *sdcard
-   master
+  * *sdcard
+  * master
 * git checkout master 
 * git merge --no-ff sdcard
 
