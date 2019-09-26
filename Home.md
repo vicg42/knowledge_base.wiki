@@ -34,3 +34,5 @@ Coef. 3.10 encoding.<br>
 # [Simulation](https://github.com/vicg42/knowledge_base/wiki/Simulation)
 # [Gitlab](https://github.com/vicg42/knowledge_base/wiki/Gitlab)
 # [Git](https://github.com/vicg42/knowledge_base/wiki/Git)
+
+# [PYTHON](https://github.com/vicg42/knowledge_base/wiki/Python)
