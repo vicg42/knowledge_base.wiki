@@ -4,4 +4,4 @@
 
 # List of istalled modules:
 * python
-* >>> help('modules')
+* help('modules')
