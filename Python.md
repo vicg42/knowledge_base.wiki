@@ -1,5 +1,7 @@
-# Install package
-* Debayer module(https://pypi.org/project/colour-demosaicing/) 
-  * python -m pip install colour-demosaicing
+# PIP
+* install modules :  python -m pip install <name of module>
+* List of istalled modules:  python -m pip list
 
-#
+# List of istalled modules:
+* python
+* >>> help('modules')
