@@ -8,10 +8,10 @@
 * help('modules')
 
 # Действия для запуска set_sensor.py
-*sudo apt-get install python3
-*sudo apt-get install python3-pip
-*sudo apt-get install python3-tk
-*pip3 install paho-mqtt
+* sudo apt-get install python3
+* sudo apt-get install python3-pip
+* sudo apt-get install python3-tk
+* pip3 install paho-mqtt
 
 ```
 import paho.mqtt.client as mqtt
