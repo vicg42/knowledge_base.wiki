@@ -1,3 +1,8 @@
+## Выводит в столбик все примитивы с именами `*idelay_rxd*`
+```
+foreach i [get_cells -hierarchical *idelay_rxd*] { puts "$i"}
+```
+
 ## Tcl
 * [write_project_tcl](https://www.xilinx.com/support/answers/56421.html)
 * write_bd_tcl -force -no_ip_version ./prj_create.tcl
