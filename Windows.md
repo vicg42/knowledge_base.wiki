@@ -1,3 +1,7 @@
+# Window10 - автозапуск программ
+* Win + R
+* shell:startup
+
 ## 7zip из консоли: пример bat файла
 ```
 rem@echo off
