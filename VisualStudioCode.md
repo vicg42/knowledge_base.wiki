@@ -2,5 +2,8 @@
 * Editor: Render Whitespace - (all)
 * Files: Trim Trailing Whitespace - on
 
+# Keymap
+* CTRL + ALT + U  - Change Case Commands
+
 # Используемые плагины
-* Trailing Spaces - (Для удаления пробелов по сохранению файла)
+* Change-case (wmaurer) - (Change Case od worlds)
