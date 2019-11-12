@@ -4,6 +4,7 @@
 
 # Keymap
 * CTRL + ALT + U  - Change Case Commands
+* CTRL + SHIFT + P  - Ввод команд для VS
 
 # Используемые плагины
 * Change-case (wmaurer) - (Change Case od worlds)
