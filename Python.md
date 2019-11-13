@@ -7,6 +7,9 @@
 * python
 * help('modules')
 
+# 
+* https://libraries.io/pypi/paho-mqtt/1.4.0
+
 # Действия для запуска set_sensor.py
 * sudo apt-get install python3
 * sudo apt-get install python3-pip
