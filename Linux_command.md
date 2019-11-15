@@ -1,3 +1,6 @@
+# Отключение буферизации stdout
+stdbuf -o 0 <path to app>
+
 # Ubuntu Linux Change Hostname (computer name)
 * https://www.cyberciti.biz/faq/ubuntu-change-hostname-command/
 
