@@ -14,3 +14,14 @@
 ## get_user/put_user
 * get_user - Получает простую переменную из пространства пользователя.
 * put_user - Помещает простую переменную в пространство пользователя.
+
+# pr_debug() in Linux Kernel
+* При собрке ядра нужено установить CONFIG_DYNAMIC_DEBUG=y
+* При компиляции драйвера использовать
+```
+ CFLAGS_[filename].o := -DDEBUG
+```
+* пример:
+```
+ CFLAGS_user_driver.o := -DDEBUG
+```
