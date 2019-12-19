@@ -11,3 +11,4 @@
    * Выделяем слово
    * нажимаем CTRL+SHIFT+P набираем Change. Далее выбираем нужный тип изменений.
 * Markdown Preview Enhanced
+   * CTRL+k v
