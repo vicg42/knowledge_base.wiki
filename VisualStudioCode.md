@@ -8,4 +8,6 @@
 
 # Используемые плагины
 * Change-case (wmaurer) - (Change Case od worlds)
+   * Выделяем слово
+   * нажимаем CTRL+SHIFT+P набираем Change. Далее выбираем нужный тип изменений.
 * Markdown Preview Enhanced
