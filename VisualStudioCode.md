@@ -8,3 +8,4 @@
 
 # Используемые плагины
 * Change-case (wmaurer) - (Change Case od worlds)
+* Markdown Preview Enhanced
