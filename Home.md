@@ -1,5 +1,7 @@
 # https://gist.github.com/blackcater/1701e845a963216541591106c1bb9d3b
 
+# https://boerlowie.wordpress.com/2010/08/26/get-numlock-working-in-putty/
+
 Coef. 3.10 encoding.<br>
 * 3 - кол-во бит в целой части + знак
 * 10 - кол-во бит дробной части
