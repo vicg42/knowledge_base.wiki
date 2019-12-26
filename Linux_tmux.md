@@ -22,3 +22,7 @@
 * **ctrl + b + )** - Switch to the next session
 * **ctrl + b + $** - rename sessions
 
+## Option
+* **ctrl + b + :** - переключение в командный режим
+   * list-command
+* **ctrl + b + ?** - список short key
