@@ -25,4 +25,4 @@
 ## Option
 * **ctrl + b + :** - переключение в командный режим
    * list-command
-* **ctrl + b + ?** - список short key
+* **ctrl + b + ?** - список bind-key
