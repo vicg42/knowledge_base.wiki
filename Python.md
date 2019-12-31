@@ -2,6 +2,7 @@
 * install modules :  python -m pip install package name
 * uninstall modules :  python -m pip uninstall package name
 * List of istalled modules:  python -m pip list
+* install modules serial:  python -m pip install pyserial
 
 # List of istalled modules:
 * python
