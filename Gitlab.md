@@ -5,7 +5,8 @@
 * Добавляем ssh ключ из буфера обмена
 * Все. Теперь можно клонировать репозитории с помощью ключа ssh
 
-# Drawio integration GitHub
+# Drawio integration
+* 1. https://about.draw.io/integrations/
 * https://github.com/jgraph/drawio-github/blob/master/README.md
 
 # Wavedrom integration
