@@ -5,3 +5,6 @@
 * Добавляем ssh ключ из буфера обмена
 * Все. Теперь можно клонировать репозитории с помощью ключа ssh
 
+# Drawio
+* https://github.com/jgraph/drawio-github/blob/master/README.md
+
