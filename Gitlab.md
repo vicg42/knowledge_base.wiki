@@ -9,7 +9,10 @@
 * https://about.draw.io/integrations/
 * https://github.com/jgraph/drawio-github/blob/master/README.md
 
-![Self-editing Diagram](http://vicg42.github.io/knowledge_base/master/usr_diagram/drawio_usr_diagram.svg)
+![Self-editing Diagram](https://github.com/vicg42/knowledge_base/blob/master/usr_diagram/drawio_usr_diagram.svg)
+
+![Diagram](http://jgraph.github.io/drawio-github/diagram.png)
+<a href="http://jgraph.github.io/drawio-github/edit-diagram.html?repo=drawio-github&path=diagram.png" target="_blank">Edit</a> | <a href="https://www.draw.io/#Uhttps%3A%2F%2Fjgraph.github.io%2Fdrawio-github%2Fdiagram.png" target="_blank">Edit As New</a>
 
 # Wavedrom integration
 * https://github.com/wavedrom/wavedrom
