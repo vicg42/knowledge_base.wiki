@@ -11,4 +11,14 @@
 
 # Wavedrom integration
 * https://github.com/wavedrom/wavedrom
+* Диаграмма 1
+
+![signal step4](https://svg.wavedrom.com/github/vicg42/knowledge_base/master/usr_diagram/wavedroom_diagram_00.json5)
+
+* Диаграмма 2
+
+![reg bitmap](https://svg.wavedrom.com/github/vicg42/knowledge_base/master/usr_diagram/wavedroom_reg_bitmap_00.json5)
+
+# PlantULM integration
+![alternative text](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.github.com/vicg42/knowledge_base/master/usr_diagram/plantuml_diagram_00.md)
 
