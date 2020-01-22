@@ -9,6 +9,8 @@
 * https://about.draw.io/integrations/
 * https://github.com/jgraph/drawio-github/blob/master/README.md
 
+![Self-editing Diagram](http://vicg42.github.io/knowledge_base/master/usr_diagram/drawio_usr_diagram.svg)
+
 # Wavedrom integration
 * https://github.com/wavedrom/wavedrom
 * Диаграмма 1
