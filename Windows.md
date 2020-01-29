@@ -1,3 +1,6 @@
+# DOS CMD
+* https://www.celitel.info/klad/nhelp/helpbat.php?dcmd=ex_string
+
 # Window10 - автозапуск программ
 * Win + R
 * shell:startup
