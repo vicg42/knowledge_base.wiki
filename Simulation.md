@@ -1,3 +1,14 @@
+## SystemVerilog 
+### Random real number
+```
+real r_num;
+integer r_num_int;
+real r_num_frac;
+
+r_num_int = $random;
+r_num_frac = ($urandom%1000)/10000.0;
+r_num = $signed(r_num_int[3:0]) + r_num_frac;
+```
 ## Xilinx compxlib ##
 * Помощь по ключам программы compxlib
    * Например: %XILINX%\bin\nt64\compxlib -help sim
