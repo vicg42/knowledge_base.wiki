@@ -1,3 +1,9 @@
+# TMUX Save/Restore session
+* https://andrewjamesjohnson.com/restoring-tmux-sessions/
+* usage:
+   * Ctrl-b Ctrl-s : save session
+   * Ctrl-b Ctrl-r : restore session
+
 # TMUX Auto start
 * mc -e ./profile
 * add to end
