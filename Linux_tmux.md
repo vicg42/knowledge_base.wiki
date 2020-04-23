@@ -1,3 +1,16 @@
+# Одновременное выполнение команды в нескольких окнах (pans)
+* разделить экран на 2 окна
+  * CTRL+B, %
+* в 1 окне mc -v ./test0.txt
+* в 2 окне mc -v ./test1.txt
+* далее включения синхронизации
+  * CTRL+B, :
+  * :setw synchronize-panes on
+* делаем прокрутку вверх/низ стрелками
+* далее включения синхронизации
+  * CTRL+B, :
+  * :setw synchronize-panes off
+
 # TMUX Save/Restore session
 * https://andrewjamesjohnson.com/restoring-tmux-sessions/
 * usage:
