@@ -1,3 +1,6 @@
+# diff
+diff -y -W 70 alpha1 alpha2
+
 # Отключение буферизации stdout
 stdbuf -o 0 <path to app>
 
