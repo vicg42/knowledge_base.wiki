@@ -1,3 +1,8 @@
+# To get a list of the currently running sessions
+* tmux ls
+# Подключиться к сесси
+* tmux attach-session -t 0
+
 # Одновременное выполнение команды в нескольких окнах (pans)
 * разделить экран на 2 окна
   * CTRL+B, %
