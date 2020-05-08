@@ -1,6 +1,6 @@
 # Alias
 * set
-   * git config --global alias.logg=log --pretty=format:"%h %ad [%cn] | %s%d " --date=short --graph --stat --decorate=short
+   * git config --global alias.logg log --pretty=format:"%h %ad [%cn] | %s%d " --date=short --graph --stat --decorate=short
 * get list
    * git config --list
 
