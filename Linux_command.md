@@ -1,3 +1,6 @@
+# Change hostname
+https://www.cyberciti.biz/faq/ubuntu-change-hostname-command/
+
 # diff
 diff -y -W 70 alpha1 alpha2
 
