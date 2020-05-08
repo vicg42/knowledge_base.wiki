@@ -1,5 +1,8 @@
 # Alias
-* alias.logg=log --pretty=format:"%h %ad [%cn] | %s%d " --date=short --graph --stat --decorate=short
+* set
+   * git config --global alias.logg=log --pretty=format:"%h %ad [%cn] | %s%d " --date=short --graph --stat --decorate=short
+* get list
+   * git config --list
 
 # MERG
 * git branch 
