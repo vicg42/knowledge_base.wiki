@@ -1,3 +1,6 @@
+# Alias
+* alias.logg=log --pretty=format:"%h %ad [%cn] | %s%d " --date=short --graph --stat --decorate=short
+
 # MERG
 * git branch 
   * *sdcard
