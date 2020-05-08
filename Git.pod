@@ -1,22 +1,3 @@
-# Глобальные настройки
-* touch ~/.gitconfig
-* mc -e ~/.gitconfig
-* добавить настройки
-```
-[user]
-        name = Viktor Golovachenko
-        email = v.golovachenko@sparklab.by
-[credential]
-        helper = cache --timeout=3600
-[color]
-        ui = auto
-[alias]
-        logg = log --pretty=format:\"%h %ad [%cn] | %s%d \" --date=short --graph --stat --decorate=short
-        ls = log --pretty=format:\"%h %ad [%cn] | %s%d \" --date=short --graph --stat --decorate=short
-```
-* просмотреть настроки
-   * git config --list
-
 # MERG
 * git branch 
   * *sdcard
