@@ -1,3 +1,6 @@
+# kpartx
+https://www.ullright.org/ullWiki/show/mount-disk-image-files-kpartx
+
 # Change hostname
 https://www.cyberciti.biz/faq/ubuntu-change-hostname-command/
 
