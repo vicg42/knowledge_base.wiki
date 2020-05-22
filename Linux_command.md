@@ -1,5 +1,6 @@
 # Как узнать размер каталога
-du -hs /home
+* https://itproffi.ru/kak-uznat-razmer-papki-v-linux/
+* du -hs /home
 
 # kpartx
 https://www.ullright.org/ullWiki/show/mount-disk-image-files-kpartx
