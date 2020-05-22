@@ -1,3 +1,6 @@
+#Как узнать размер каталога
+*du -hs /home
+
 # kpartx
 https://www.ullright.org/ullWiki/show/mount-disk-image-files-kpartx
 
