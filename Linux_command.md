@@ -31,6 +31,8 @@ stdbuf -o 0 <path to app>
 
 # Монтирование удаленных SMB каталогов
 *https://www.oslogic.ru/knowledge/629/montirovanie-rassharennyh-setevyh-papok-v-ubuntu/
+* sudo mount -t cifs //192.168.171.2/MentorProjects /mnt/share -o username=v.golovachenko,noexec,vers=2.0
+* sudo umount /mnt/share
 
 # Инофрмация о разделах диска (partion)
 * sudo lsblk -o name,mountpoint,label,size,uuid
