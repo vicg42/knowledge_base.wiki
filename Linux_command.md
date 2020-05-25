@@ -1,3 +1,6 @@
+# What is the difference between the Bash operators [[ vs [ vs ( vs ((?
+https://unix.stackexchange.com/questions/306111/what-is-the-difference-between-the-bash-operators-vs-vs-vs
+
 # Как узнать размер каталога
 * https://itproffi.ru/kak-uznat-razmer-papki-v-linux/
 * du -hs /home
