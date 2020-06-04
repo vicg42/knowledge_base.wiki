@@ -1,3 +1,6 @@
+# Показать все файлы находящиеся под контроллем git
+* git ls-tree -r master --name-only
+
 # MERG
 * git branch 
   * *sdcard
