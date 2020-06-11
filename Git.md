@@ -1,3 +1,6 @@
+# "git status" without untracked files
+* git status -uno
+
 # Показать все файлы находящиеся под контроллем git
 * git ls-tree -r master --name-only
 
