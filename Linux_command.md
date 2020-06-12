@@ -1,8 +1,10 @@
-#SYSTEMD
+# SYSTEMD
 * [Listing Running Services Under SystemD in Linux](https://www.tecmint.com/list-all-running-services-under-systemd-in-linux/)
 ```
 systemctl list-units --type=service
 ```
+* https://www.tecmint.com/manage-services-using-systemd-and-systemctl-in-linux/
+
 # What is the difference between the Bash operators [[ vs [ vs ( vs ((?
 https://unix.stackexchange.com/questions/306111/what-is-the-difference-between-the-bash-operators-vs-vs-vs
 
