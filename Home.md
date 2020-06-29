@@ -14,6 +14,8 @@ Coef. 3.10 encoding.<br>
 
 # [MatLab](https://github.com/vicg42/knowledge_base/wiki/MatLab)
 
+# [Mentor](https://github.com/vicg42/knowledge_base/wiki/Mentor)
+
 # Исходники полезных скриптов
 * https://github.com/vicg42/knowledge_base/tree/master/scripts
 
