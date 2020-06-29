@@ -1,3 +1,6 @@
+# Закоммитить только сообщение
+git commit --allow-empty -m "build-20200629141234"
+
 # "git status" without untracked files
 * git status -uno
 
