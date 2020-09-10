@@ -41,6 +41,9 @@ git rm -r tmp_files
 # Просмотр адреса к удаленного репозитория
 git remote -v
 
+# Список веток
+git show-branch -a --list
+
 # удаленный репозиторий (PUSH)
 git push origin master
 
