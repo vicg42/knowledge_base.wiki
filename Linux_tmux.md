@@ -1,3 +1,6 @@
+# Показать номера окон
+* CTRL+B, q
+
 # To get a list of the currently running sessions
 * tmux ls
 # Подключиться к сесси
