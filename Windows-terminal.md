@@ -1,0 +1,1 @@
+#https://tyapk.ru/blog/post/open-windows-terminal-in-current-folder
