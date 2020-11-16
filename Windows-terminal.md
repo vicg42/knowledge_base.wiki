@@ -1,1 +1,1 @@
-#https://tyapk.ru/blog/post/open-windows-terminal-in-current-folder
+# [windows-terminal-in-current-folder](https://tyapk.ru/blog/post/open-windows-terminal-in-current-folder)
