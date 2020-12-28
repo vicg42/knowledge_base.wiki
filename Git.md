@@ -1,3 +1,6 @@
+# TAG
+git push origin <tag_name>
+
 # Закоммитить только сообщение
 git commit --allow-empty -m "build-20200629141234"
 
