@@ -2,6 +2,7 @@
 log --graph --abbrev-commit --decorate --date=relative --format=format:'%C(bold blue)%h%C(reset) - %C(bold green)(%ar)%C(reset) %C(white)%s%C(reset) %C(dim white)- %an%C(reset)%C(bold yellow)%d%C(reset)' --all --stat
 
 # TAG
+git tag -a v1.4 -m "my version 1.4"
 git push origin <tag_name>
 
 # Закоммитить только сообщение
