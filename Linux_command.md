@@ -1,3 +1,6 @@
+# Patch
+* patch -p1 -i ./patch
+   * -p3 tells the patch command to skip 3 leading slashes from the filenames present in the patch file. In our case, the filename in patch file is “/usr/src/openvpn-2.3.2/aclocal.m4”, since you have given “-p3”, 3 leading slashes, i.e. until /usr/src/ is ignored
 # SYSTEMD
 * [Listing Running Services Under SystemD in Linux](https://www.tecmint.com/list-all-running-services-under-systemd-in-linux/)
 
