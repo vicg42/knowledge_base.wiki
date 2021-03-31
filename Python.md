@@ -1,3 +1,5 @@
+# Управление версиями python
+* https://www.fosslinux.com/39384/switching-between-python-2-and-3-versions-on-ubuntu-20-04.htm
 # PIP
 * install modules :  python -m pip install package name
 * uninstall modules :  python -m pip uninstall package name
