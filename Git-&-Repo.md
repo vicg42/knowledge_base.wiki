@@ -1,3 +1,7 @@
+# Git config
+* git config --list
+* git config --global user.name "v.golovachenko"
+* git config --global user.email "v.golovachenko@sparklab.by"
 # Repo
 * https://source.android.com/setup/develop
 
