@@ -1,10 +1,14 @@
 # Управление версиями python
 * https://www.fosslinux.com/39384/switching-between-python-2-and-3-versions-on-ubuntu-20-04.htm
+
 # PIP
 * install modules :  python -m pip install package name
 * uninstall modules :  python -m pip uninstall package name
 * List of istalled modules:  python -m pip list
 * install modules serial:  python -m pip install pyserial
+
+# Install
+* https://packaging.python.org/guides/installing-using-linux-tools/
 
 # List of istalled modules:
 * python
