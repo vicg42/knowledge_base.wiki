@@ -4,6 +4,7 @@
 # [Как разделить экран](https://docs.microsoft.com/en-us/windows/terminal/panes)
 * вертикальное разделение: ALT SHIFT +  
 * горизонтальное разделение: ALT SHIFT -  
+* Изменение размеров: ALT SHIFT (стрелки:top,bottom,left,right)
 * закрыть: CTRL SHIFT w
 # SSH
 * ssh-keygen -f "c:\Users\vicg\.ssh\known_hosts" -R "10.0.0.1"
