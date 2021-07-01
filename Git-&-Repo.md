@@ -9,9 +9,13 @@
 log --graph --abbrev-commit --decorate --date=relative --format=format:'%C(bold blue)%h%C(reset) - %C(bold green)(%ar)%C(reset) %C(white)%s%C(reset) %C(dim white)- %an%C(reset)%C(bold yellow)%d%C(reset)' --all --stat
 
 # TAG
-* git tag -a v1.4 -m "my version 1.4"
-* git push origin <tag_name>
-* https://devconnected.com/how-to-delete-local-and-remote-tags-on-git/
+* добавить tag
+  * git tag -a <tag_name> -m "my version 1.4"
+  * git push origin <tag_name>
+* удалить tag
+  * git tag --delete <tag_name>
+  * git push --delete origin <tag_name>
+* более подробно о git tag (https://devconnected.com/how-to-delete-local-and-remote-tags-on-git/)
 
 # Закоммитить только сообщение
 git commit --allow-empty -m "build-20200629141234"
