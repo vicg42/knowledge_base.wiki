@@ -1,3 +1,12 @@
+# Проброс порта 8086
+* Задача: подключиться с ПК (Windows) к JUNO подключенное к ПК (Linux)
+* На ПК(Linux):
+    * sudo apt install socat
+    * socat TCP-LISTEN:8086,fork TCP4:10.0.0.1:22
+* На ПК(Windows):
+    * подключиться программой WinScp к ПК(Linux).
+        * 192.168.171.119:8086
+        * имя пользователя/ пароль : root/root
 # Patch
 * patch -p1 -i ./patch
    * -p3 tells the patch command to skip 3 leading slashes from the filenames present in the patch file. In our case, the filename in patch file is “/usr/src/openvpn-2.3.2/aclocal.m4”, since you have given “-p3”, 3 leading slashes, i.e. until /usr/src/ is ignored
