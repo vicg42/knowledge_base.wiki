@@ -1,3 +1,5 @@
+# Удалить ключ ssh соответствующего IP
+* ssh-keygen -f "/home/user/.ssh/known_hosts" -R "10.0.0.1"
 # Проброс порта 8086
 * Задача: подключиться с ПК (Windows) к JUNO подключенное к ПК (Linux)
 * На ПК(Linux):
