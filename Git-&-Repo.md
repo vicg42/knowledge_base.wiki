@@ -62,14 +62,12 @@ git rm file.txt
 # удалить каталог
 git rm -r tmp_files
 
-# Просмотр адреса к удаленного репозитория
-git remote -v
+# удаленный репозиторий
+* Просмотр адреса: git remote -v
+* git push origin master
+* git pull origin
+* добавление удаленного репозитория: git remote add [remote-name] https://github.com/paulboone/ticgit
+* Получение изменений из удалённого репозитория: git fetch [remote-name]
 
 # Список веток
 git show-branch -a --list
-
-# удаленный репозиторий (PUSH)
-git push origin master
-
-# удаленный репозиторий (PULL)
-git pull
