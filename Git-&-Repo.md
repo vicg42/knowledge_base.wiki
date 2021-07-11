@@ -1,7 +1,7 @@
 # Rename branch
-* git branch -m <oldBranchName> <newBranchName>
-* git push origin :<oldBranchName>
-* git push --set-upstream origin <newBranchName>
+* `git branch -m <oldBranchName> <newBranchName>`
+* `git push origin :<oldBranchName>`
+* `git push --set-upstream origin <newBranchName>`
 
 # Git config
 * git config --list
