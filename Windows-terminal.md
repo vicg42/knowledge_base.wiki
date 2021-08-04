@@ -8,3 +8,4 @@
 * закрыть: CTRL SHIFT w
 # SSH
 * ssh-keygen -f "c:\Users\vicg\.ssh\known_hosts" -R "10.0.0.1"
+# https://docs.microsoft.com/en-us/windows/wsl/wsl2-mount-disk
