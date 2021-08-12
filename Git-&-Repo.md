@@ -1,3 +1,6 @@
+# Создание ветки и переключение на неё
+* git checkout -b <branch_name>
+
 # Rename branch
 * `git branch -m <oldBranchName> <newBranchName>`
 * `git push origin :<oldBranchName>`
