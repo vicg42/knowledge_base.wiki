@@ -1,3 +1,13 @@
+##
+* Install the kernel image and modules:
+* $ kver=$(strings arch/arm64/boot/Image | grep -i "Linux version" | awk '{print $3}')
+* $ sudo cp arch/arm64/boot/Image.gz /media/user/rootfs/boot/Image.gz-${kver}
+* $ sudo ln -fs /boot/Image.gz-${kver} /media/user/rootfs/boot/Image.gz
+* $ sudo make ARCH=arm64 modules_install INSTALL_MOD_PATH=/media/user/rootfs
+
+* Install the device trees:
+* $ sudo cp arch/arm64/boot/dts/freescale/*imx*var*.dtb /media/user/rootfs/boot/
+
 ## Image vs zImage vs uImage
 * Image
   * the generic Linux kernel binary image file.
