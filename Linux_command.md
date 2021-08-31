@@ -1,3 +1,4 @@
+# [обработка ошибок в BASH](https://www.xmodulo.com/catch-handle-errors-bash.html)
 # Удалить ключ ssh соответствующего IP
 * ssh-keygen -f "/home/user/.ssh/known_hosts" -R "10.0.0.1"
 # Проброс порта 8086
