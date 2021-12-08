@@ -1,3 +1,4 @@
+# https://medium.com/riow/vscode-show-full-path-in-title-bar-b0cb731b330
 # Settings
 * Editor: Render Whitespace - (all)
 * Files: Trim Trailing Whitespace - on
