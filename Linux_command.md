@@ -1,3 +1,7 @@
+# Как узнать где расположен header. (how to find path to header file)
+* https://askubuntu.com/questions/706512/cant-access-cairo-h
+*  apt-file search --regex  /cairo.h
+
 # [инфа о диске и партициях](https://www.binarytides.com/linux-command-check-disk-partitions/)
 # [обработка ошибок в BASH](https://www.xmodulo.com/catch-handle-errors-bash.html)
 # Удалить ключ ssh соответствующего IP
