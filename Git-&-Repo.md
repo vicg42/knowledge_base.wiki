@@ -51,8 +51,8 @@ git commit --allow-empty -m "build-20200629141234"
 * git branch 
   * *sdcard
   * master
-* git checkout master 
-* git merge --no-ff sdcard
+* git checkout master (переключиться на ветку, в которую вы хотите мержить) 
+* git merge --no-ff sdcard  (мержим ветку sdcard в master) 
 
 # Показать всю историю файла (включая историю переименований).
 * git log --follow -p -- <файл>
