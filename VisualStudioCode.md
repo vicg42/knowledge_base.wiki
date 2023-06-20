@@ -13,7 +13,7 @@
    * нажимаем CTRL+SHIFT+P набираем Change. Далее выбираем нужный тип изменений.
 * Markdown Preview Enhanced
    * CTRL+k v
-* DEBUG
+* DEBUG настройка (./vscode/launch.json)
 ```
 {
     // Use IntelliSense to learn about possible attributes.
@@ -22,33 +22,54 @@
     "version": "0.2.0",
     "configurations": [
         {
-            "name": "SystemC-debug",
+            "name": "gcc - Build and debug active file",
             "type": "cppdbg",
             "request": "launch",
             "program": "${workspaceRoot}/build/tpl",
             "args": [
                 // "-i ../samples/dev/generated_data/...",
-                // "--ai ../samples/dev/generated_data/black_frame.raw",
-                "-i ../samples/dev/airoit/chessboard-16x10-320x240-gimp-gradient-main25-16b.raw",
-                "--ai ../samples/dev/airoit/chessboard-16x10-320x240-gimp-gradient-main25-16b.raw",
-                "-m ../samples/dev/airoit/dataDescription.toml",
-                "-p ../samples/dev/airoit/pipelineSetting-roit.toml",
-                // "-o ../build/results/pipline_out.raw",
-                // "--ao ../build/results/result_sct.raw",
-                "-o ../samples/dev/airoit/_result/pipline_out.raw",
-                "--ao ../samples/dev/airoit/_result/result_sct.raw",
-                "-t", //use this keys for show waveforms with gtkwave
-                "-b airoit_scalerht", //airoit_firht firht firvt airoit_scalerht
-                //---------------
-                //debug printf
-                //---------------
-                "-v 1", //level of debug printf
-                "-d airoit_scalerht", //module for debug printf
-                // "-d airoit_firht", //module for debug printf
+                // "--ai ../samples/dev/generated_data/015_640x480_RAW_16BIT_128.raw",
+                // "-i ../samples/dev/airoit/chessboard-16x10-320x240-gimp-gradient-main25-16b.raw",
+                // "--ai ../samples/dev/airoit/chessboard-16x10-320x240-gimp-gradient-main25-16b.raw",
+                // "-i ../samples/dev/airoit/city-640x480-16b.raw",
+                // "--ai ../samples/dev/airoit/city-640x480-16b.raw",
+                // "-i ../samples/dev/roi_scaler/city-640x480-16b.raw",
+                // "--ai ../samples/dev/roi_scaler/city-640x480-16b.raw",
+                // "-i ../samples/dev/roi_scaler/10x10-gimp-gradient-16b.raw",
+                // "--ai ../samples/dev/roi_scaler/10x10-gimp-gradient-16b.raw",
+                // "-m ../samples/dev/roi_scaler/dataDescription.toml",
+                // "-p ../samples/dev/roi_scaler/pipelineSetting.toml",
+                // "-o ../test/roi_scaler/pipline_out.raw",
+                // "--ao ../test/roi_scaler/result_sct.raw",
+                // "-i ../test/roi_scaler/city-640x480-16b.raw",
+                // "--ai ../test/roi_scaler/city-640x480-16b.raw",
+                // "-m ../test/roi_scaler/cfg_dataDescription.toml",
+                // "-p ../test/roi_scaler/city-640x480-16b-scale0.69-systemc-model.toml",
+                // "-o ../test/roi_scaler/pipline_out.raw",
+                // "--ao ../test/roi_scaler/result_sct.raw",
+                // "-v 1",
+                // "-d roi_scalerht",
+                // "-d roi_scalervt",
+                // "-t",
+                // "-b roi_scalerht",
+                // // "-b roi_scalervt",
+
+                "-i ../samples/dev/roi_binning/10x10-gimp-gradient-16b.raw",
+                "--ai ../samples/dev/roi_binning/10x10-gimp-gradient-16b.raw",
+                "-m ../samples/dev/roi_binning/dataDescription.toml",
+                "-p ../samples/dev/roi_binning/pipelineSetting.toml",
+                "-o ../test/roi_binning/pipline_out.raw",
+                "--ao ../test/roi_binning/result_sct.raw",
+                "-v 1",
+                "-d roi_binningt",
+                "-t",
+                "-b roi_binningt",
+
+
                 "-f 0",
-                "-f 2",
+                "-f 6",
             ],
-            "stopAtEntry": false,
+            //"stopAtEntry": true,
             "cwd": "${workspaceRoot}/build/",
             "environment": [],
             "externalConsole": false,
@@ -62,6 +83,20 @@
             ],
             // "preLaunchTask": "C/C++: gcc build active file",
             "miDebuggerPath": "/usr/bin/gdb"
+        },
+        {
+            "name": "Python: Current File",
+            "type": "python",
+            "request": "launch",
+            "program": "${file}",
+            "console": "integratedTerminal",
+            "args": [
+                "-i/home/v.halavachenka/work/hlm-head/samples/dev/roi_binning/10x10-gimp-gradient-16b.png",
+                "-c/home/v.halavachenka/work/hlm-head/samples/dev/roi_binning/pipelineSetting.toml",
+                "-o/home/v.halavachenka/work/hlm-head/samples/dev/roi_binning/ttt.png",
+                "-v"
+            ],
+            "justMyCode": true
         }
     ]
 }
