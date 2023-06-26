@@ -1,3 +1,6 @@
+# клонирование репозитория с определенным SSH ключем
+* https://ralphjsmit.com/git-custom-ssh-key
+
 # Создание ветки и переключение на неё
 * git checkout -b <branch_name>
 
