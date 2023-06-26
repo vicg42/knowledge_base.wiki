@@ -1,5 +1,7 @@
 # клонирование репозитория с определенным SSH ключем
 * https://ralphjsmit.com/git-custom-ssh-key
+* example:
+   * git clone --config core.sshCommand="ssh -i /home/v.halavachenka/work/vicg42-github/_ssh_key/github_ssh_id_rsa" git@github.com:vicg42/pyuvm-test.git
 
 # Создание ветки и переключение на неё
 * git checkout -b <branch_name>
