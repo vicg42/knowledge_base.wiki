@@ -6,6 +6,7 @@ Coef. 3.10 encoding.<br>
 * 3 - кол-во бит в целой части + знак
 * 10 - кол-во бит дробной части
 
+# [Open-Source-Simulators](https://github.com/vicg42/knowledge_base/wiki/open-source-simulators)
 # [Windows terminal](https://github.com/vicg42/knowledge_base/wiki/Windows-terminal)
 # [VisualStudioCode](https://github.com/vicg42/knowledge_base/wiki/VisualStudioCode)
 
