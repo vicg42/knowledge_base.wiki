@@ -1,3 +1,7 @@
+# how to know current shell
+* https://www.cyberciti.biz/tips/how-do-i-find-out-what-shell-im-using.html
+  * echo "$SHELL"
+
 # Как узнать где расположен header. (how to find path to header file)
 * https://askubuntu.com/questions/706512/cant-access-cairo-h
 *  apt-file search --regex  /cairo.h
