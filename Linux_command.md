@@ -1,3 +1,5 @@
+* https://stackoverflow.com/questions/3657860/bash-append-text-to-last-line-of-file
+
 # how to know current shell
 * https://www.cyberciti.biz/tips/how-do-i-find-out-what-shell-im-using.html
   * echo "$SHELL"
