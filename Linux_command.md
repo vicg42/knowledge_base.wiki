@@ -1,3 +1,9 @@
+* VNC
+* start vncserver
+```
+vncserver
+```
+
 * https://stackoverflow.com/questions/3657860/bash-append-text-to-last-line-of-file
 
 # how to know current shell
