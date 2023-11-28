@@ -1,3 +1,14 @@
+##
+```tcl
+if { [lindex $tcl_platform(os) 0]  == "Windows" } {
+	if {[string length [pwd]] < 90} {
+		puts "Project path length ok."
+	} else {
+		error "Path to project is too long, please reduce the path and try again."
+	}
+}
+```
+
 ## Выводит в столбик все примитивы с именами `*idelay_rxd*`
 ```
 foreach i [get_cells -hierarchical *idelay_rxd*] { puts "$i"}
