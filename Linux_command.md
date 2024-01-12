@@ -1,3 +1,5 @@
+* [how-to-make-partitions-mount-at-startup](https://askubuntu.com/questions/164926/how-to-make-partitions-mount-at-startup)
+
 * VNC
 * start vncserver
 ```
