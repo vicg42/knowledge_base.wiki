@@ -13,6 +13,11 @@
    * Run Get-ExecutionPolicy. If it returns not RemoteSigned, then run Set-ExecutionPolicy -Scope CurrentUser RemoteSigned.
 1. `cd <path to chocolatey-install-packages.ps1>`
 1. `./chocolatey-install-packages.ps1`
+## uninstall
+* uninstall all packages
+    ```
+    choco uninstall all
+    ```
 
 # my packages
 1. [Login on Chocolatey package page](https://community.chocolatey.org/packages)
