@@ -16,6 +16,7 @@
 
 # my packages
 ```
+choco install chocolateygui --version 2.1.0 -y
 choco install vscode --version 1.85.2 -y
 choco install git --version 2.43.0 -y
 choco install googlechrome --version 120.0.6099.268 -y
