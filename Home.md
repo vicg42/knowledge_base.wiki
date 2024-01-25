@@ -10,7 +10,7 @@ Coef. 3.10 encoding.<br>
 * 10 - кол-во бит дробной части
 
 # [Open-Source-Simulators](https://github.com/vicg42/knowledge_base/wiki/open-source-simulators)
-# [Windows](https://github.com/vicg42/knowledge_base/wiki/windows%E2%80%90os)
+# [Windows](https://github.com/vicg42/knowledge_base/wiki/Windows-terminal)
 # [VisualStudioCode](https://github.com/vicg42/knowledge_base/wiki/VisualStudioCode)
 
 # [SSH_KEYS](https://github.com/vicg42/knowledge_base/wiki/ssh_keys)
