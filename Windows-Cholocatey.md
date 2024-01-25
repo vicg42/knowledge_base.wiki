@@ -15,6 +15,7 @@
 1. `./chocolatey-install-packages.ps1`
 
 # my packages
+1. [Login on Chocolatey package page](https://community.chocolatey.org/packages)
 ```
 choco install chocolateygui --version 2.1.0 -y
 choco install vscode --version 1.85.2 -y
