@@ -1,3 +1,4 @@
+# [Windows terminal](https://github.com/vicg42/knowledge_base/wiki/Windows-terminal)
 # SSH
 * ssh-keygen -f "C:\\Users\\vicg/.ssh/known_hosts" -R "192.168.1.1"
 # [Help Windows калькулятор](https://johnas42.wordpress.com/2017/05/27/%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D0%B2-%D0%BA%D0%B0%D0%BB%D1%8C%D0%BA%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80%D0%B5-windows-10-%D1%81-%D0%BA%D0%BB%D0%B0%D0%B2%D0%B8%D0%B0%D1%82%D1%83%D1%80%D1%8B/)
