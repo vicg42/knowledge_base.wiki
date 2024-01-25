@@ -22,7 +22,6 @@
 # my packages
 1. [Login on Chocolatey package page](https://community.chocolatey.org/packages)
 ```
-choco install chocolateygui --version 2.1.0 -y
 choco install vscode --version 1.85.2 -y
 choco install git --version 2.43.0 -y
 choco install googlechrome --version 120.0.6099.268 -y
@@ -51,4 +50,6 @@ choco install viber --version 18.8.0.4 -y
 choco install expressvpn --version 12.70.0.10 -y
 choco install qbittorrent --version 4.6.3 -y
 choco install sumatrapdf --version 3.5.2 -y
+choco install microsoft-windows-terminal --version 1.18.3181 -y
+choco install chocolateygui --version 2.1.0 -y
 ```
