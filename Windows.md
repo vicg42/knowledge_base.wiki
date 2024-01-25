@@ -1,3 +1,4 @@
+# [Cholocatey](https://github.com/vicg42/knowledge_base/wiki/Windows-Cholocatey)
 # [Windows terminal](https://github.com/vicg42/knowledge_base/wiki/Windows-terminal)
 # SSH
 * ssh-keygen -f "C:\\Users\\vicg/.ssh/known_hosts" -R "192.168.1.1"
