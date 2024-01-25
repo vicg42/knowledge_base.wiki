@@ -10,7 +10,7 @@
       * Copy Script
       * create `chocolatey-install-packages.ps1` and past this copy to this file
 1. open Powershell as an administrative shell
-   * Run Get-ExecutionPolicy. If it returns not RemoteSigned, then run Set-ExecutionPolicy -Scope CurrentUser RemoteSigned.
+   * Run `Get-ExecutionPolicy`. If it returns not RemoteSigned, then run `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`.
 1. `cd <path to chocolatey-install-packages.ps1>`
 1. `./chocolatey-install-packages.ps1`
 ## uninstall
