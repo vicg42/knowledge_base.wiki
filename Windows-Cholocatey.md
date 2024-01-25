@@ -1,5 +1,5 @@
-# [install](https://chocolatey.org/install#individual)
-# [Commands](https://docs.chocolatey.org/en-us/choco/commands/)
+# [How install Chocolaty](https://chocolatey.org/install#individual)
+# [Chocolaty Commands](https://docs.chocolatey.org/en-us/choco/commands/)
 
 # Select packages
 1. [Select needed packages](https://community.chocolatey.org/packages)
