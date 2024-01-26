@@ -1,1 +1,7 @@
-#
+# Set user mac address
+1. run wsl
+1. `cp /mnt/<path to directory with config files wsl> ./`
+1. `sudo ./config-mac-wsl.sh`
+1. Open PowerShell in administrator mode
+1. `wsl --shutdown`
+1. run wsl
