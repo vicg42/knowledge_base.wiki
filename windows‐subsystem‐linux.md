@@ -6,4 +6,4 @@
 1. `wsl --shutdown`
 1. run wsl
 
-## [scripts for change mac wsl](wsl/wsl-set-mac-for-license)
+## [scripts for change mac wsl](https://github.com/vicg42/knowledge_base/tree/master/wsl/wsl-set-mac-for-license)
