@@ -1,3 +1,5 @@
+* sed (https://unix-man.livejournal.com/11938.html)
+
 * создание символической ссылки /etc/mtab на /proc/mounts. Для этого выполните:
 ``` bash
 ln -sf /proc/mounts /etc/mtab
