@@ -1,4 +1,5 @@
 * sed (https://unix-man.livejournal.com/11938.html)
+  * sed '0,/TEST2/s/TEST2/TEST/' -i /tmp/test.txt  # первое вхождение
 
 * создание символической ссылки /etc/mtab на /proc/mounts. Для этого выполните:
 ``` bash
