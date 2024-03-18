@@ -5,7 +5,7 @@
 
 * создание символической ссылки /etc/mtab на /proc/mounts. Для этого выполните:
 ``` bash
-ln -sf /proc/mounts /etc/mtab
+ln -s [path of the target file/directory] [symbolic name]
 ```
 
 * [how-to-make-partitions-mount-at-startup](https://askubuntu.com/questions/164926/how-to-make-partitions-mount-at-startup)
