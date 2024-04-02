@@ -1,3 +1,7 @@
+# Shortcut
+* Ctrl + ` : To Focus on Integrated Terminal
+* Ctrl + 1 : To Focus on Editor (If editor-2 command would be ctrl+2)
+
 # Set user mac address
 1. run wsl
 1. `cp /mnt/<path to directory with config files wsl> ./`
