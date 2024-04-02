@@ -1,5 +1,6 @@
 # Shortcut
 * Ctrl + ` : To Focus on Integrated Terminal
+* Ctrl + 0 : To Focus on Explorer
 * Ctrl + 1 : To Focus on Editor (If editor-2 command would be ctrl+2)
 
 # Set user mac address
