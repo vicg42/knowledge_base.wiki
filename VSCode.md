@@ -1,3 +1,10 @@
+# Shortcut
+* Ctrl + ` : To Focus on Integrated Terminal
+* Ctrl + 0 : To Focus on Explorer
+* Ctrl + 1 : To Focus on Editor (If editor-2 command would be ctrl+2)
+* Ctrl + Alt + PageUp : Terminal: scroll up
+* Ctrl + Alt + PageDown : Terminal: scroll down
+
 # https://medium.com/riow/vscode-show-full-path-in-title-bar-b0cb731b330
 # Settings
 * Editor: Render Whitespace - (all)
