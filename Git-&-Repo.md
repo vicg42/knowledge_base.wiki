@@ -1,3 +1,7 @@
+# почистить локальный репозитроий от осиротевших веток
+
+git remote prune origin
+
 # Решение конфликта
 ```bash
  * branch              debug-gpu-and-fctrl -> FETCH_HEAD
