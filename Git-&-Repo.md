@@ -129,7 +129,10 @@ git rm -r tmp_files
 * git pull origin
 * добавление удаленного репозитория: git remote add [remote-name] https://github.com/paulboone/ticgit
 * Получение изменений из удалённого репозитория: git fetch [remote-name]
-* git push <remote_name> --delete <branch_name>
+* remote branch delete
+```bash
+git push origin -d gpu-copy-sprite-from-mcu-cb
+```
 
 # Список веток
 git show-branch -a --list
