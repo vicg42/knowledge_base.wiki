@@ -1,3 +1,13 @@
+####
+* 
+In my case I just simply did this by :
+
+git pull --rebase
+I was able to get all the remote changes on my local branch.
+
+Thanks.
+
+
 # Доступ через SSH (Linux)
 * генерим ключ -  в консоли набираем ssh-keygen. далее на все вопросы Enter
 * открываем файл ~/.ssh/id_rsa.pub и копируем содержиаое в буфер
